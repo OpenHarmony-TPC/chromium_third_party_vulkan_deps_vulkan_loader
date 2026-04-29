@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "Vulkan-Loader",
+        "License": "Apache-2.0",
+        "License File": "LICENSE.txt",
+        "Version Number": "052ac24611eced7b0ca62cc5cca2eeeb2051fa28",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://github.com/KhronosGroup/Vulkan-Loader@052ac24611eced7b0ca62cc5cca2eeeb2051fa28",
+        "Description": "第三方软件vulkan-loader，Vulkan加载器"
+    }
+]
